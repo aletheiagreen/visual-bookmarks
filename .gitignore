@@ -1,0 +1,9 @@
+__pycache__/
+.DS_Store
+# 万一把工作目录设在了这里：私人内容一律不进仓库
+/书签.md
+/历史记忆.md
+/预览.html
+/scan_report.json
+/backup/
+/build/
